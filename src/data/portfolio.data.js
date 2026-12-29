@@ -1,7 +1,11 @@
 
+import threeLmCert from "../files/threeLmCert.pdf";
+import golivraxCert from "../files/golivraxCert.pdf";
 import jwayCert from "../files/jwayservices.pdf";
 import valaCert from "../files/valablue.pdf";
 
+import nextactLogo from "../images/nextactLogo.png";
+import threeLmLogo from "../images/threeLmLogo.jpg";
 import golivraxLogo from "../images/golivraxLogo.png";
 import jwayLogo from "../images/jwayLogo.jpg";
 import valaLogo from "../images/valaLogo.png";
@@ -170,15 +174,16 @@ export const portfolioData = {
   email: "jabbourjamal27@gmail.com",
   phone: "+212 607 781703",
   location: "Agadir, maroc",
-  age: "26 ",
+  age: " ",
   portfolio: "https://portfolio-kappa-beryl-20.vercel.app/",
   availability: "Télétravail ou présentiel",
   about:
-    "Ingénieur d'État en Génie Informatique (2025), spécialisé en développement Full Stack avec Spring Boot et React.js. Autonome, analytique et orienté solutions, je recherche un poste de Développeur Full Stack / Software Engineer pour contribuer à des projets innovants .",
+    "Ingénieur d'État en Génie Informatique, spécialisé en développement Full Stack avec Spring Boot et React.js. Autonome, analytique et orienté solutions, je recherche un poste de Développeur Full Stack / Software Engineer pour contribuer à des projets innovants .",
   languages: [
     { name: "Arabe", level: "Maternel", flag: "🇲🇦" },
+    { name: "Tamazight", level: "Maternel", flag: "Z" },
     { name: "Français", level: "Courant", flag: "🇫🇷" },
-    { name: "Anglais", level: "Langue de formation", flag: "🇬🇧" },
+    { name: "Anglais", level: "Intermidiaire", flag: "🇬🇧" },
   ],
   skills: [
   { 
@@ -244,6 +249,39 @@ export const portfolioData = {
 ],
 experiences: [
   {
+    title: "Développeur Full Stack",
+    company: "NEXTACT SOLUTIONS",
+    logo: nextactLogo,
+    website: "https://nextact-solutions.com/",
+    location: "Agadir, Maroc",
+    period: "Oct 2026 – Jan 2027",
+    type: "Stage",
+    bullets: [
+      "Développé une plateforme interne de gestion intégrée avec Spring Boot, React.js et PostgreSQL.",
+      "Digitalisé les processus métiers à travers les modules Achats, Ventes, Facturation, Caisse, Stock, RH et Gestion commerciale.",
+      "Conçu et intégré des API REST sécurisées avec Spring Security et JWT pour la gestion des utilisateurs, des rôles et des permissions."
+    ],
+    stack: ["Java", "Spring Boot", "React.js", "Next.js", "PostgreSQL", "Spring Security", "JWT", "Git"],
+    certificate: null
+  },
+  {
+    title: "Développeur Backend",
+    company: "3LM SOLUTIONS",
+    logo: threeLmLogo,
+    website: "https://www.3lmsolutio",
+    location: "Bizerte, Tunisie",
+    period: "Juil 2026 – Sep 2026",
+    type: "Stage",
+    bullets: [
+      "Développé une plateforme B2B internationale d'import-export avec Spring Boot et PostgreSQL.",
+      "Intégré des mécanismes d'authentification et de sécurisation avec Spring Security, JWT et OAuth2.",
+      "Implémenté des fonctionnalités de gestion des annonces, de paiement via Stripe et de messagerie en temps réel avec WebSocket et RabbitMQ.",
+      "Intégré des API externes pour les taux de change et les services logistiques, avec tests et documentation OpenAPI."
+    ],
+    stack: ["Java", "Spring Boot", "PostgreSQL", "Spring Security", "JWT", "OAuth2", "WebSocket", "RabbitMQ", "Stripe", "Redis"],
+    certificate: threeLmCert
+  },
+  {
     title: "Responsable Technique",
     company: "GOLIVRAX",
     logo: golivraxLogo,
@@ -258,7 +296,7 @@ experiences: [
       "Participé activement à la maintenance évolutive de la plateforme, garantissant une disponibilité de service optimale."
     ],
     stack: ["PHP", "WordPress", "MySQL", "CPanel", "JavaScript"],
-    certificate: null 
+    certificate: golivraxCert 
   },
   {
     title: "Développeur Full Stack – Projet de Fin d'Études",
@@ -620,50 +658,9 @@ projects: [
     period: "Sep 2016 – Jun 2019",
     mention: "Très Bien",
     attestation: bacberhil
-  },
-
-  {
-    degree: "Enseignement Secondaire Collégial",
-    specialty: "études générales ",
-    school: "Collège Eddakhla",
-    schoolDesc: "Établissement d’enseignement secondaire collégial assurant les bases fondamentales scientifiques et linguistiques.",
-    city: "Oulad Berhil",
-    country: "Maroc",
-    period: "Sep 2013 – Jun 2016",
-    mention: "Bien",
-    attestation: null
-  },
-
-  {
-    degree: "Enseignement Primaire",
-    specialty: "Éducation primaire",
-    school: "École Harron Errachid",
-    schoolDesc: "École primaire assurant l’apprentissage des bases fondamentales : lecture, écriture et calcul.",
-    city: "Oulad Berhil",
-    country: "Maroc",
-    period: "Sep 2007 – Jun 2013",
-    mention: "Très Bien",
-    attestation: primaire
   }
 ],
   certificates: [
-  { 
-    name: "La langue allemande à partir de zéro", 
-    organisme: "MAAREF PLATFORME", 
-     icon: almand,
-    date: "26/04/2022", 
-    category: "Langues", 
-    description: "Description du certificat Almand.",
-    attestation: almand 
-  },
-  { 
-    name: "les Bases de Finance", 
-    organisme: "HP LIFE", 
-    date: "02/12/2022", 
-    category: "Économie", 
-    description: "Certificat en bases de la finance.",
-    attestation: basefInance 
-  },
   { 
     name: "Les bases de  l'nformatique", 
     organisme: "EDUCATION DIGITALE", 
@@ -705,76 +702,12 @@ projects: [
     attestation: commerceGoogle 
   },
   { 
-    name: "Félicitations de première année de collège", 
-    organisme: "Lycée Eddakhla ouled berhil", 
-    date: "L'année scolaire 2013-2014", 
-    category: "Félicitations", 
-    description: "Certificat de félicitations.",
-    attestation: congrat7 
-  },
-  { 
-    name: "Félicitations pour l'obtention de baccalauréat", 
-    organisme: "Lycée Eddakhla ouled berhil", 
-    date: "06/2019", 
-    category: "Félicitations", 
-    description: "Certificat de félicitations pour le Bac.",
-    attestation: congratBac 
-  },
-  { 
-    name: "Félicitations de première année de baccalauréat", 
-    organisme: "Lycée Eddakhla ouled berhil", 
-    date: "L'année scolaire 2017-2018", 
-    category: "Félicitations", 
-    description: "Certificat de félicitations Bac 1.",
-    attestation: congratbac1 
-  },
-  { 
-    name: "Création de sites Web", 
-    organisme: "EDUCATION DIGITALE", 
-    date: "23/07/2023", 
-    category: "DÉVELOPPEMENT INFORMATIQUE", 
-    description: "Certificat création de sites web.",
-    attestation: creersiteweb 
-  },
-  { 
-    name: "Créez gratuitement un site web professionnel.", 
-    organisme: "MAAREF PLATFORME", 
-    date: "12/02/2023", 
-    category: "DÉVELOPPEMENT INFORMATIQUE", 
-    description: "Certificat création de sites web.",
-    attestation: crierSiteWeb 
-  },
-  { 
     name: "Certificat de reconnaissance", 
     organisme: "Le Croissant-Rouge marocain à Oulad Berhil et le bureau régional de l'Organisation marocaine pour la mobilisation générale pour la patrie", 
     date: "26/07/2020", 
     category: "Volontariat", 
     description: "Certificat de participation au Croissant Rouge.",
     attestation: croissantRouge 
-  },
-  { 
-    name: "CSS pour les débutants", 
-    organisme: "MAAREF PLATFORME", 
-    date: "07/03/2023", 
-    category: "Langage de programmation", 
-    description: "Certificat CSS pour débutants.",
-    attestation: cssBeg 
-  },
-  { 
-    name: "conception pédagogique AR", 
-    organisme: "MAHARA TECH", 
-    date: "07/2020", 
-    category: "Design", 
-    description: "Certificat en design institutionnel.",
-    attestation: designInstitustionel 
-  },
-  { 
-    name: "conception pédagogique ANG", 
-    organisme: "MAHARA TECH", 
-    date: "07/2020", 
-    category: "Design", 
-    description: "Certificat en design institutionnel (FR).",
-    attestation: designInstitustionelfr 
   },
   { 
     name: "Devenir développeur /développeuse web full-stack", 
@@ -825,30 +758,6 @@ projects: [
     attestation: diamondCovid 
   },
   { 
-    name: "Comment gagner de l'argent depuis la maison", 
-    organisme: "UDEMY", 
-    date: "22/05/2020", 
-    category: "Développement Personnel", 
-    description: "Certificat Earn.",
-    attestation: earn 
-  },
-  { 
-    name: "La psychologie positive", 
-    organisme: "MAAREF PLATFORME", 
-    date: "13/02/2022", 
-    category: "Développement Personnel", 
-    description: "Certificat Esprit Positif.",
-    attestation: espritPositif 
-  },
-  { 
-    name: "Excellence Personnelle", 
-    organisme: "ROSHD PLATFORME", 
-    date: "07/05/2020", 
-    category: "Développement Personnel", 
-    description: "Certificat d'excellence personnelle.",
-    attestation: exelancePersonnele 
-  },
-  { 
     name: "Git et GitHub", 
     organisme: "365 DataScience", 
     date: "05/11/2024", 
@@ -879,14 +788,6 @@ projects: [
     category: "Langage de programmation", 
     description: "Fondamentaux du développement web front-end.",
     attestation: htmlcssjs 
-  },
-  { 
-    name: "Impression 3D", 
-    organisme: "HP LIFE", 
-    date: "17/05/2020", 
-    category: "Design", 
-    description: "Certificat imprimante.",
-    attestation: imprimante 
   },
   { 
     name: "Introduction AI", 
@@ -935,14 +836,6 @@ projects: [
     category: "Volontariat", 
     description: "Certificat membre actif.",
     attestation: membreActif 
-  },
-  { 
-    name: "techniques d'activation éducative", 
-    organisme: "Diamond family - Club des jeunes de l'association Najah Al-Shawatat", 
-    date: "05/01/2020", 
-    category: "Développement Personnel", 
-    description: "Certificat Najah Chwatat.",
-    attestation: najahChwatat 
   },
   { 
     name: "Certificat de reconnaissance", 
@@ -1017,14 +910,6 @@ projects: [
     attestation: robotique2 
   },
   { 
-    name: "Apprendre la programmation avec Scratch", 
-    organisme: "EDUCATION DIGITALE", 
-    date: "15/10/2022", 
-    category: "Informatique générale", 
-    description: "Certificat Scratch.",
-    attestation: scratch 
-  },
-  { 
     name: "Secourisme et Gestes élémentaires de Survie", 
     organisme: "Institut Africain de Santé Privée", 
     date: "14/12/2018", 
@@ -1065,28 +950,12 @@ projects: [
     attestation: talentscreatifs 
   },
   { 
-    name: "Certificat en technologies de l'information (CIT)", 
-    organisme: "MAAREF PLATFORME", 
-    date: "15/02/2022", 
-    category: "Informatique générale", 
-    description: "Certificat Tech Info.",
-    attestation: techInfo 
-  },
-  { 
     name: "Attestation de participation", 
     organisme: "Club social EST Agadir", 
     date: "29/11/2019", 
     category: "Volontariat", 
     description: "Certificat Tmanar Club Social.",
     attestation: tmanarClubSocial 
-  },
-  { 
-    name: "Félicitations de première année de Lycée", 
-    organisme: "Lycée Eddakhla ouled berhil", 
-    date: "2016 - 2017", 
-    category: "Félicitations", 
-    description: "Certificat tronc commun.",
-    attestation: troncCommun 
   }
 ],
 };
