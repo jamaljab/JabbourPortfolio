@@ -28,7 +28,6 @@ export default function About() {
             <div className="grid grid-cols-2 gap-4">
               {[
                 { icon: "📍", label: "Localisation", value: location },
-                { icon: "🎂", label: "Âge", value: `${age} ans` },
                 { icon: "💼", label: "Statut", value: availability },
                 { icon: "✉️", label: "Email", value: email },
               ].map((item) => (
@@ -59,7 +58,7 @@ export default function About() {
                       style={{ 
                         width: lang.level === "Maternel" ? "100%" :
                                lang.level === "Courant" ? "90%" :
-                               lang.level === "Langue de formation" ? "70%" : "50%"
+                               lang.level === "Intermidiaire" ? "70%" : "50%"
                       }}
                     />
                   </div>
