@@ -12,6 +12,7 @@ import Footer from "./components/Footer/Footer";
 
 import AnimatedBackground from "./components/ui/AnimatedBackground";
 import ParticleCursor from "./components/ui/ParticleCursor";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
           <Contact />
         </main>
         <Footer />
+        <Analytics />
       </div>
     </ThemeProvider>
   );
